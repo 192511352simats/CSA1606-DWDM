@@ -1,0 +1,7 @@
+x <- c(100,70,60,90,90)
+z <- (x-mean(x))/sd(x)
+cat("Z-score =", z, "\n")
+mad <- mean(abs(x-mean(x)))
+z2 <- (x-mean(x))/mad
+cat("MAD Z-score =", z2, "\n")
+cat("Age Z-score =", (35-46.44)/12.94)
