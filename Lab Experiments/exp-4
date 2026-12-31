@@ -1,0 +1,8 @@
+s <- c(60,65,70,55,80,75,68,72,58)
+t <- c(5.0,4.6,4.3,5.5,3.8,4.0,4.4,4.2,5.2)
+cat("Speed SD =", sd(s), "\n")
+cat("Speed Variance =", var(s), "\n")
+cat("Time SD =", sd(t), "\n")
+cat("Time Variance =", var(t), "\n")
+cat("Speed CV =", sd(s)/mean(s)*100, "\n")
+cat("Time CV =", sd(t)/mean(t)*100)
