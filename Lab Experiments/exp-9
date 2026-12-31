@@ -1,0 +1,4 @@
+x <- c(-986,217,-45,756,305,99,1200)
+j <- ceiling(log10(max(abs(x))+1))
+scaled <- x/10^j
+print(data.frame(Original=x, Scaled=scaled))
