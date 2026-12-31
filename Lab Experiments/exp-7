@@ -1,0 +1,6 @@
+x <- c(200,300,400,600,1000)
+norm <- (x-min(x))/(max(x)-min(x))
+cat("Normalized data =", norm, "\n")
+cat("Age =", (35-23)/(61-23), "\n")
+f <- function(v,min,max) (v-min)/(max-min)
+cat("Feature =", f(80000,50000,100000))
